@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #050816;
+  --color-accent-blue: #2563eb;
+  --color-accent-violet: #8b5cf6;
+  --color-accent-glow: rgba(59, 130, 246, 0.5);
+  
+  --font-sans: 'Inter', 'Satoshi', 'Geist', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-primary-dark text-slate-100 font-sans antialiased;
+    cursor: none;
+    overflow-x: hidden;
+  }
+  
+  body.is-hovering::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0.1) 100%);
+    pointer-events: none;
+    z-index: 9990;
+    mix-blend-mode: overlay;
+    animation: cinematicFlicker 0.15s infinite alternate;
+  }
+
+  @keyframes cinematicFlicker {
+    0% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.02); }
+    100% { opacity: 0.3; transform: scale(0.98); }
+  }
+  
+  /* Hide scrollbar for clean cinematic feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-primary-dark;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-800 rounded-full;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl overflow-hidden hover:border-white/20 transition-all duration-300;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 20px var(--color-accent-glow);
+  }
+  
+  .box-glow {
+    box-shadow: 0 0 30px -10px var(--color-accent-glow);
+  }
+}
