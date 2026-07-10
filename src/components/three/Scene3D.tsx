@@ -48,7 +48,7 @@ const Phone = () => {
             {/* HTML Content Overlay */}
             <Html transform position={[0, 0, 0.02]} scale={1.1} distanceFactor={1.5} zIndexRange={[100, 0]} className="pointer-events-none">
               <div className="w-[320px] h-[670px] bg-[#050816] rounded-[24px] overflow-hidden flex flex-col items-center justify-center border border-white/5 relative">
-                <img src="/assets/harshal.png" alt="Harshal Sonar" className="absolute top-8 w-32 h-32 rounded-full object-cover border-4 border-[#1d4ed8]" />
+                <img src="https://i.postimg.cc/Vk6zvjmD/harshal.png" alt="Harshal Sonar" className="absolute top-8 w-32 h-32 rounded-full object-cover border-4 border-[#1d4ed8]" />
                 
                 <div className="absolute top-44 text-center">
                   <h3 className="text-white text-xl font-bold">Harshal Sonar</h3>

@@ -87,7 +87,7 @@ const About = () => {
                   <div className="relative mb-6">
                     <div className="absolute inset-0 bg-blue-500/30 blur-2xl rounded-full"></div>
                     <div className="w-32 h-32 rounded-full overflow-hidden border-2 border-white/20 relative z-10 p-1 bg-[#050816]">
-                      <img src="/assets/harshal.png" alt="Harshal Sonar" className="w-full h-full object-cover rounded-full" />
+                      <img src="https://i.postimg.cc/Vk6zvjmD/harshal.png" alt="Harshal Sonar" className="w-full h-full object-cover rounded-full" />
                     </div>
                   </div>
                   
