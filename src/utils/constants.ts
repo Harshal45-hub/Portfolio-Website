@@ -141,7 +141,18 @@ export const projects = [
       'RAG'
     ],
     images: [
-      // Add NetLess screenshots here
+      "/images/Netless1.webp",
+      "/images/Netless2.webp",
+      "/images/Netless3.webp",
+      "/images/Netless4.webp",
+      "/images/Netless5.webp",
+      "/images/Netless6.webp",
+      "/images/Netless7.webp",
+      "/images/Netless8.webp",
+      "/images/Netless9.webp",
+      "/images/Netless10.webp",
+      "/images/Netless11.webp",
+      "/images/Netless12.webp",
     ],
     color: 'from-cyan-500/20 to-blue-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_NETLESS
