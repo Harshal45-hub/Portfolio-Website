@@ -70,9 +70,8 @@ export const projects = [
     ],
     tech: ['React Native', 'TypeScript', 'Redux Toolkit', 'Firebase', 'Maps'],
     images: [
-      "https://i.postimg.cc/3wSyDYq5/Screenshot-2026-07-09-141352.png",
-      "https://i.postimg.cc/T32YjBgj/Screenshot-2026-07-09-141404.png",
-      "https://i.postimg.cc/1XZy8dyp/Screenshot-2026-07-09-141416.png"
+      "/images/basicEcommerce1.png",
+      "/images/basicEcommerce2.png"
     ],
     color: 'from-blue-500/20 to-violet-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_DRIPNXT
@@ -91,8 +90,8 @@ export const projects = [
     ],
     tech: ['React Native', 'Node.js', 'MongoDB', 'AI API'],
     images: [
-      "https://i.postimg.cc/6QkXPP2n/Screenshot-2026-07-09-160419.png",
-      "https://i.postimg.cc/K8VSKW5W/Screenshot-2026-07-09-160432.png"
+      "/images/Farmlink1.png",
+      "/images/Farmlink2.png"
     ],
     color: 'from-emerald-500/20 to-teal-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_FARMLINK
@@ -112,11 +111,45 @@ export const projects = [
     ],
     tech: ['React Native', 'TypeScript', 'Node.js', 'MongoDB'],
     images: [
-      "https://i.postimg.cc/FRVBxCj4/Screenshot-2026-07-08-205919.png"
+      "/images/Velora1.png"
     ],
     color: 'from-purple-500/20 to-pink-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_VELORA
-  }
+  },
+
+{
+  id: 'netless',
+  title: 'Netless',
+  type: 'AI-Powered Chat Application',
+  description: 'A modern AI-powered chat application designed to deliver seamless and intelligent conversations. Features a clean, responsive interface with real-time messaging, AI-generated responses, and a smooth chat experience with dynamic message rendering and typing animations.',
+  features: [
+    'AI-Powered Conversations',
+    'Real-Time Chat Interface',
+    'Dynamic Response Streaming',
+    'Typing Animations',
+    'Conversation History',
+    'Modern Chat UI',
+    'Responsive Design'
+  ],
+  tech: ['React Native', 'TypeScript', 'Node.js', 'MongoDB', 'AI API'],
+  images: [
+    "/images/Netless1.webp",
+    "/images/Netless2.webp",
+    "/images/Netless3.webp",
+    "/images/Netless4.webp",
+    "/images/Netless5.webp",
+    "/images/Netless6.webp",
+    "/images/Netless7.webp",
+    "/images/Netless8.webp",
+    "/images/Netless9.webp",
+    "/images/Netless10.webp",
+    "/images/Netless11.webp",
+    "/images/Netless12.webp"
+  ],
+  color: 'from-cyan-500/20 to-blue-500/20',
+  githubUrl: import.meta.env.VITE_GITHUB_NETLESS
+}
+
 ]
 
 export const stats = [

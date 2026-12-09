@@ -100,7 +100,7 @@ const ScreenContent = ({ texture }: { texture: THREE.Texture }) => (
 
 // Suspense boundary so useTexture can load
 const PhoneScreen = () => {
-  const texture = useTexture('https://i.postimg.cc/Vk6zvjmD/harshal.png')
+  const texture = useTexture('/images/harshal.png')
   return <ScreenContent texture={texture} />
 }
 
