@@ -1,8 +1,8 @@
-import { 
-  FaReact, FaNodeJs, FaGitAlt, FaMobileAlt 
+import {
+  FaReact, FaNodeJs, FaGitAlt, FaMobileAlt
 } from 'react-icons/fa'
-import { 
-  SiTypescript, SiJavascript, SiRedux, SiFirebase, 
+import {
+  SiTypescript, SiJavascript, SiRedux, SiFirebase,
   SiMongodb, SiExpress, SiAndroidstudio
 } from 'react-icons/si'
 import { TbApi } from 'react-icons/tb'
@@ -117,38 +117,36 @@ export const projects = [
     githubUrl: import.meta.env.VITE_GITHUB_VELORA
   },
 
-{
-  id: 'netless',
-  title: 'Netless',
-  type: 'AI-Powered Chat Application',
-  description: 'A modern AI-powered chat application designed to deliver seamless and intelligent conversations. Features a clean, responsive interface with real-time messaging, AI-generated responses, and a smooth chat experience with dynamic message rendering and typing animations.',
-  features: [
-    'AI-Powered Conversations',
-    'Real-Time Chat Interface',
-    'Dynamic Response Streaming',
-    'Typing Animations',
-    'Conversation History',
-    'Modern Chat UI',
-    'Responsive Design'
-  ],
-  tech: ['React Native', 'TypeScript', 'Node.js', 'MongoDB', 'AI API'],
-  images: [
-    "/images/Netless1.webp",
-    "/images/Netless2.webp",
-    "/images/Netless3.webp",
-    "/images/Netless4.webp",
-    "/images/Netless5.webp",
-    "/images/Netless6.webp",
-    "/images/Netless7.webp",
-    "/images/Netless8.webp",
-    "/images/Netless9.webp",
-    "/images/Netless10.webp",
-    "/images/Netless11.webp",
-    "/images/Netless12.webp"
-  ],
-  color: 'from-cyan-500/20 to-blue-500/20',
-  githubUrl: import.meta.env.VITE_GITHUB_NETLESS
-}
+
+  {
+    id: 'netless',
+    title: 'NetLess',
+    type: 'Offline-First AI Knowledge Assistant',
+    description: 'An AI-powered knowledge assistant designed for students with limited or unreliable internet connectivity. NetLess uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from offline knowledge packs and generate intelligent, context-aware answers using the Gemma 3 model. It provides reliable, source-backed responses without requiring constant internet connectivity.',
+    features: [
+      'Offline-First AI Assistance',
+      'Retrieval-Augmented Generation (RAG)',
+      'Offline Knowledge Packs',
+      'Gemma 3 Language Model',
+      'Semantic Search',
+      'Context-Aware Responses',
+      'Source-Cited Answers',
+      'Low-End Device Optimization'
+    ],
+    tech: [
+      'React Native',
+      'TypeScript',
+      'Gemma 3',
+      'pgvector',
+      'RAG'
+    ],
+    images: [
+      // Add NetLess screenshots here
+    ],
+    color: 'from-cyan-500/20 to-blue-500/20',
+    githubUrl: import.meta.env.VITE_GITHUB_NETLESS
+  }
+
 
 ]
 
