@@ -153,7 +153,7 @@ export const projects = [
       "/images/Netless12.webp",
     ],
     color: 'from-cyan-500/20 to-blue-500/20',
-    githubUrl: import.meta.env.VITE_GITHUB_NETLESS
+    githubUrl: import.meta.env.VITE_GITHUB_NETLESS || 'https://github.com/Harshal45-hub/AIbot'
   }
 ]
 
