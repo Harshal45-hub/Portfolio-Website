@@ -116,8 +116,6 @@ export const projects = [
     color: 'from-purple-500/20 to-pink-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_VELORA
   },
-
-
   {
     id: 'netless',
     title: 'NetLess',
@@ -157,8 +155,6 @@ export const projects = [
     color: 'from-cyan-500/20 to-blue-500/20',
     githubUrl: import.meta.env.VITE_GITHUB_NETLESS
   }
-
-
 ]
 
 export const stats = [
